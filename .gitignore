@@ -1,0 +1,27 @@
+# deps
+node_modules/
+.pnpm-store/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# build
+.next/
+dist/
+build/
+out/
+.expo/
+coverage/
+
+# supabase local
+supabase/.branches/
+supabase/.temp/
+
+# os / editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.log
